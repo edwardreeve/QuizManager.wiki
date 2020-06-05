@@ -1,0 +1,5 @@
+Up against the clock now! I was working right until 6pm on Friday and didn't update a bunch of Wiki docs etc, so have just finished tidying up some admin which took 30 mins or so.
+
+Priority is just to burn through the last user stories, and try not to get bogged down troubleshooting - if stuck for more than 10 mins, move on. Once done, it's time to test I can publish this to run on another machine, update the Readme accordingly, then admin tidy up, and user documentation. Tweaks at the end of the day if there's time; my Makers invigilator says I've got 1hr 40 mins of time over and above the core 9am-6pm hours, due to missed breaks or check-in times etc, and I can imagine I'll need it. 
+
+[PREVIOUS](https://github.com/makersacademy/Edward-Reeve-SP/wiki/Daily-Retro,-Day-4) | [NEXT](https://github.com/makersacademy/Edward-Reeve-SP/wiki/Program-Code-and-Testing,-Day-5)

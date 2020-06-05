@@ -1,0 +1,1 @@
+this is not optimised for DB performance. Would need to consider profiling the difference in performance with e.g. lazy loading and in memory caching, once traffic levels were 

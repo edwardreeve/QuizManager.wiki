@@ -1,0 +1,7 @@
+In hindsight, I think yesterday was pretty productive and I'm in a good place, with 3 days to go. There's a good foundation to build on, now that the data and app structure is in place. Much of the app functionality will be driven by combining info from the 3 different classes that comprise a full quiz, and EF Core uses the `DBSet<T>` for its database tables. This class implements `IEnumerable`, so I can use Linq etc to query exactly the info I need, whenever I need it. 
+
+The most important thing for today is to be really clear about what I need to implement. I'll work on one User Story at a time, and break it down into discrete tasks. Each story will be a separate Trello List, with each task represented by a separate card. That should keep me on track and encourage me to get into a cycle with a really quick feedback loop. Plan, implement, test, repeat. If I've got anything wrong, or misunderstood some requirements, I should quickly realise and be able to sort it out before building on top of the mistake. 
+
+_**Decision** I'll use Trello to track the coding and testing work. There'll be one list per previously defined user story, with the option to add more as required. Each list will contain one card per task, and each task will have acceptance criteria I'll define during planning._
+
+[PREVIOUS](https://github.com/makersacademy/Edward-Reeve-SP/wiki/Daily-Retro,-Day-2) | [NEXT](https://github.com/makersacademy/Edward-Reeve-SP/wiki/Program-Code-and-Testing,-Day-3)
